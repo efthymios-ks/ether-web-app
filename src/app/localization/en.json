@@ -1,0 +1,1100 @@
+{
+    "common": {
+        "accept": "Accept",
+        "back": "Back",
+        "cancel": "Cancel",
+        "change": "Change",
+        "close": "Close",
+        "connect": "Connect",
+        "decline": "Decline",
+        "delete": "Delete",
+        "details": "Details",
+        "disconnect": "Disconnect",
+        "dismiss": "Dismiss",
+        "done": "Done",
+        "install": "Install",
+        "loading": "Loading",
+        "more": "More",
+        "moreActions": "More actions",
+        "next": "Next",
+        "ok": "OK",
+        "pause": "Pause",
+        "previous": "Previous",
+        "reload": "Reload",
+        "resume": "Resume",
+        "save": "Save",
+        "send": "Send",
+        "stop": "Stop",
+        "tryAgain": "Try again",
+        "turnOn": "Turn on",
+        "pinFormat": "Use {min} to {max} digits.",
+        "files": {
+            "one": "{count} file",
+            "other": "{count} files"
+        },
+        "time": {
+            "today": "Today",
+            "yesterday": "Yesterday",
+            "todayAt": "Today {time}",
+            "yesterdayAt": "Yesterday {time}",
+            "noDate": "No date",
+            "secondsLeft": {
+                "one": "{count} s left",
+                "other": "{count} s left"
+            },
+            "minutesLeft": {
+                "one": "{count} min left",
+                "other": "{count} min left"
+            },
+            "hoursMinutesLeft": "{hours} h {minutes} min left",
+            "daysHoursLeft": "{days} d {hours} h left",
+            "waitingForConnection": "Waiting for the connection…",
+            "estimating": "Estimating time left…"
+        },
+        "duration": {
+            "minutes": "{minutes} min",
+            "hours": "{hours} h",
+            "hoursMinutes": "{hours} h {minutes} min"
+        }
+    },
+    "shell": {
+        "documentTitle": "Ether",
+        "description": "Send files between devices on the same Wi‑Fi, directly, with no server.",
+        "skipToContent": "Skip to content",
+        "loading": "Loading Ether…",
+        "orbit": "Looking for nearby devices",
+        "header": {
+            "home": "Ether, home",
+            "previousSessions": "Previous sessions",
+            "settings": "Settings"
+        },
+        "language": {
+            "label": "Language",
+            "current": "Language: {name}"
+        },
+        "theme": {
+            "label": "Theme",
+            "current": "Theme: {name}",
+            "light": "Light",
+            "dark": "Dark"
+        },
+        "toasts": {
+            "logViewerUnavailable": "The log viewer is not available.",
+            "pairFirst": "Pair a device first, then pick the files.",
+            "resumingFiles": {
+                "one": "Resuming {count} file.",
+                "other": "Resuming {count} files."
+            },
+            "resumingWhereStopped": {
+                "one": "Resuming {count} file where it stopped.",
+                "other": "Resuming {count} files where they stopped."
+            },
+            "partialDataLost": {
+                "one": "Partial data of {count} file was lost, restarting.",
+                "other": "Partial data of {count} files was lost, restarting."
+            },
+            "partialsExpired": {
+                "one": "{count} old partial file deleted to free space.",
+                "other": "{count} old partial files deleted to free space."
+            },
+            "historyTrimmed": {
+                "one": "{count} old history entry cleared.",
+                "other": "{count} old history entries cleared."
+            },
+            "linkCopied": "Link copied. Paste it into your browser.",
+            "copyAddress": "Copy the address from the menu instead.",
+            "updateAfterTransfer": "The update installs once the transfer finishes.",
+            "invalidLinkCode": "This page was opened without a valid Ether code.",
+            "peerLeft": "{name} disconnected."
+        },
+        "sendAsNew": {
+            "title": "Send as new files?",
+            "message": {
+                "one": "{count} file didn’t match anything waiting to resume. Send it as a new file?",
+                "other": "{count} files didn’t match anything waiting to resume. Send them as new files?"
+            }
+        },
+        "replyElsewhere": {
+            "title": "Scan the reply from inside the app",
+            "message": "This reply belongs to a code shown in an Ether tab that isn’t open any more. On the first device, tap Show my code again, then Scan reply or Paste reply inside Ether."
+        },
+        "startup": {
+            "notSupportedTitle": "This browser can’t run Ether",
+            "notSupportedIntro": "Ether sends files straight between two browsers, and this one is missing:",
+            "notSupportedAdvice": "Open this page in a current version of Safari, Chrome, Edge, Samsung Internet or Firefox.",
+            "featureWebRtc": "WebRTC (RTCPeerConnection)",
+            "featureStorage": "IndexedDB storage",
+            "pairingContinuedTitle": "Pairing continued in the other tab",
+            "pairingContinuedText": "The reply you opened went to the tab that shows this device’s code. Switch to it; you can close this one.",
+            "sharedElsewhereTitle": "The shared files are in the other Ether window",
+            "sharedElsewhereText": "Ether was already open, so the files wait there. Switch to that window to send them; you can close this one.",
+            "shareFailedTitle": "The shared files didn’t arrive",
+            "shareFailedText": "Ether couldn’t store them; this device may be out of space. Free up some space, then share them again.",
+            "otherTabTitle": "Ether is open in another tab",
+            "otherTabText": "Only one tab can hold a connection. Switch to the other tab, or close it and try again here.",
+            "otherTabNotTaken": "The other tab did not take the code. Scan the reply from inside the app.",
+            "startErrorTitle": "Ether couldn’t start",
+            "startErrorText": "Storage may be blocked, for example in a private window, or another tab is upgrading Ether."
+        }
+    },
+    "notices": {
+        "region": "Notices",
+        "copyLink": "Copy link",
+        "keepOpenIos": "Keep the app open until done. iOS pauses the connection when the screen locks or you switch apps.",
+        "wake": "Keep this screen open: this browser can’t keep it on by itself.",
+        "updateReady": "An update is ready.",
+        "updateAfterTransfer": "An update is ready. It can install once the transfer finishes.",
+        "updateNow": "Update now",
+        "relay": {
+            "usedUp": "The nearby-devices relay has used up today’s free Cloudflare allowance.",
+            "silent": "The nearby-devices relay isn’t answering. Today’s free Cloudflare allowance is probably used up.",
+            "resetsAt": "It starts again at {time} (in {wait}). Nearby devices still show through public relays, and the QR code always works.",
+            "resetsSoon": "It should start again any minute now. Nearby devices still show through public relays, and the QR code always works.",
+            "fallback": "Nearby devices still show through public relays, and the QR code always works."
+        },
+        "install": {
+            "text": "Install Ether to open it offline, with its own storage.",
+            "how": "How?",
+            "title": "Install Ether",
+            "iosShare": "Tap the Share button in Safari.",
+            "iosAddToHomeScreen": "Tap Add to Home Screen.",
+            "iosOpenFromHomeScreen": "Open Ether from the Home Screen from now on.",
+            "android": "Open the browser menu and tap Install app or Add to Home screen."
+        },
+        "inApp": {
+            "browser": "This app’s built-in browser limits the camera, downloads and storage. Open this page in your browser.",
+            "ios": "This app’s built-in browser limits the camera, downloads and storage. Tap ⋯ and choose Open in Safari.",
+            "android": "This app’s built-in browser limits the camera, downloads and storage. Tap ⋮ and choose Open in Chrome."
+        },
+        "identityIos": "Safari and the Home Screen app keep separate history. Use the Home Screen app every time."
+    },
+    "home": {
+        "heading": "Home",
+        "identity": {
+            "region": "This device",
+            "youAre": "You are",
+            "pin": "PIN",
+            "noPin": "none",
+            "nameButton": "Device name: {name}, change it",
+            "pinButtonNone": "PIN: none, set one",
+            "pinButtonSet": "PIN: set, change it"
+        },
+        "visibility": {
+            "paired": "Visible to paired devices only",
+            "none": "Visible to no one",
+            "window": "Visible to everyone for {minutes} min"
+        },
+        "connected": {
+            "title": "Connected",
+            "connected": "Connected",
+            "lost": "Connection lost",
+            "transferring": "Transferring",
+            "open": "Open session with {name}",
+            "paused": "Nearby search is paused while you’re connected. Disconnect to connect to another device."
+        },
+        "pairWithCode": "Can’t see it? Pair with a code"
+    },
+    "settings": {
+        "title": "Settings",
+        "close": "Close settings",
+        "saveFailed": "Could not save the change. Try again.",
+        "version": "Ether {version}",
+        "deviceName": {
+            "label": "Device name",
+            "help": "Nearby devices see this name."
+        },
+        "pin": {
+            "remove": "Remove PIN",
+            "removed": "PIN removed."
+        },
+        "findNearbyDevices": {
+            "label": "Find nearby devices",
+            "help": "Uses public relays to find devices on the same Wi‑Fi."
+        },
+        "askBeforeReceiving": {
+            "label": "Ask before receiving",
+            "help": "Review each batch before it arrives."
+        },
+        "sounds": {
+            "label": "Sounds",
+            "help": "A soft chime when something needs you: a pairing request, files offered, an answer, a finished or failed transfer."
+        },
+        "visibleTo": {
+            "label": "Visible to",
+            "help": "Who sees this device in their Nearby list.",
+            "everyone": "Everyone nearby",
+            "paired": "Paired devices",
+            "none": "No one",
+            "everyoneDetail": "Anyone on the same Wi‑Fi who has Ether open.",
+            "pairedDetail": "Only devices you have connected to before.",
+            "noneDetail": "You still see nearby devices and can connect to them.",
+            "window": "Everyone for 10 minutes",
+            "windowThenPaired": "Then back to paired devices.",
+            "windowThenNone": "Then back to no one.",
+            "windowLeftThenPaired": {
+                "one": "{count} min left, then back to paired devices.",
+                "other": "{count} min left, then back to paired devices."
+            },
+            "windowLeftThenNone": {
+                "one": "{count} min left, then back to no one.",
+                "other": "{count} min left, then back to no one."
+            },
+            "windowRowPaired": "Everyone for {minutes} min, then paired devices",
+            "windowRowNone": "Everyone for {minutes} min, then no one"
+        },
+        "storage": {
+            "label": "Storage",
+            "checking": "Checking…",
+            "usedAndFree": "{used} used · {free} free",
+            "used": "{used} used",
+            "free": "{free} free",
+            "unknown": "Use not known",
+            "clearAll": "Clear all data…",
+            "clearAllTitle": "Clear all data?",
+            "clearAllMessage": "Deletes every session, all history, the files stored in the app and the saved logs. ZIPs already downloaded stay where they were saved. This cannot be undone.",
+            "clearAllConfirm": "Clear all data",
+            "cleared": "All data cleared.",
+            "clearFailed": "Could not clear. Try again."
+        },
+        "rename": {
+            "suggestions": "Suggestions",
+            "moreSuggestions": "More suggestions",
+            "empty": "Enter a name.",
+            "length": "Use {min}–{max} characters.",
+            "saved": "Name saved.",
+            "failed": "Could not save the name. Try again."
+        },
+        "pinSheet": {
+            "setTitle": "Set a PIN",
+            "changeTitle": "Change your PIN",
+            "text": "Devices must enter it to connect to you. With a PIN, you don’t need to accept each request.",
+            "label": "New PIN, {min} to {max} digits",
+            "placeholder": "{min}–{max} digits",
+            "set": "PIN set.",
+            "failed": "Could not save the PIN. Try again."
+        },
+        "licenses": {
+            "title": "Open-source licenses",
+            "intro": {
+                "one": "Ether ships with this open-source package. It keeps its original license.",
+                "other": "Ether ships with these {count} open-source packages. Each one keeps its original license."
+            },
+            "failed": "The licenses could not be loaded.",
+            "asText": "Open them as a text file"
+        }
+    },
+    "lists": {
+        "files": "Files",
+        "select": "Select",
+        "search": {
+            "label": "Search files",
+            "placeholder": "Search",
+            "clear": "Clear search"
+        },
+        "view": {
+            "button": "View and filter",
+            "buttonFiltered": {
+                "one": "View and filter, {count} filter on",
+                "other": "View and filter, {count} filters on"
+            },
+            "title": "View & filter",
+            "show": "Show",
+            "all": "All",
+            "received": "Received",
+            "sent": "Sent",
+            "groupBy": "Group by",
+            "day": "Day",
+            "month": "Month",
+            "year": "Year",
+            "showAs": "Show as",
+            "list": "List",
+            "tiles": "Tiles",
+            "type": "Type",
+            "status": "Status",
+            "clearFilters": "Clear filters"
+        },
+        "filter": {
+            "types": {
+                "image": "Photos",
+                "video": "Videos",
+                "audio": "Audio",
+                "document": "Documents",
+                "otherFiles": "Other files"
+            },
+            "statuses": {
+                "notDownloaded": "Not downloaded",
+                "downloaded": "Downloaded",
+                "failed": "Failed",
+                "sent": "Sent",
+                "notSent": "Not sent yet"
+            },
+            "filtered": "Filtered: {filters}",
+            "clear": "Clear",
+            "clearLabel": "Clear filters"
+        },
+        "empty": {
+            "noMatch": "No files match these filters.",
+            "nothingYet": "No files yet.",
+            "nothingReceived": "Nothing received yet.",
+            "nothingSent": "Nothing sent yet.",
+            "noSearchMatch": "No files match “{query}”.",
+            "noSearchMatchFiltered": "No files match “{query}” with these filters.",
+            "clearSearch": "Clear search",
+            "clearFilters": "Clear filters"
+        },
+        "groups": {
+            "countNumber": "{count}",
+            "count": {
+                "one": "{count} item",
+                "other": "{count} items"
+            },
+            "selectDay": "Select day",
+            "selectMonth": "Select month",
+            "selectYear": "Select year",
+            "unselectDay": "Unselect day",
+            "unselectMonth": "Unselect month",
+            "unselectYear": "Unselect year",
+            "buttonLabel": "{action}: {group}"
+        },
+        "selection": {
+            "label": "Selection",
+            "count": {
+                "one": "{count} selected",
+                "other": "{count} selected"
+            },
+            "selectAll": "Select all",
+            "unselectAll": "Unselect all",
+            "selectAllLabel": {
+                "one": "Select the {count} item",
+                "other": "Select all {count} items"
+            },
+            "unselectAllLabel": {
+                "one": "Unselect all {count} item",
+                "other": "Unselect all {count} items"
+            },
+            "selectAllReceived": "Select all received",
+            "unselectAllReceived": "Unselect all received",
+            "selectAllReceivedLabel": {
+                "one": "Select all received, {count} file",
+                "other": "Select all received, {count} files"
+            },
+            "unselectAllReceivedLabel": {
+                "one": "Unselect all received, {count} file",
+                "other": "Unselect all received, {count} files"
+            },
+            "range": "Range",
+            "rangeHint": "Tap the first and the last item",
+            "rangeToast": "Tap the first and the last item.",
+            "zip": "ZIP",
+            "zipCount": "ZIP ({count})",
+            "downloadZip": "Download ZIP",
+            "downloadZipCount": "Download ZIP ({count})",
+            "delete": "Delete",
+            "deleteCount": "Delete ({count})",
+            "downloadNew": "New",
+            "downloadNewLabel": "Download new files",
+            "deleteTitle": {
+                "one": "Delete {count} received file ({size}) from the app?",
+                "other": "Delete {count} received files ({size}) from the app?"
+            },
+            "deleteMessage": "Downloaded ZIPs keep their copies.",
+            "deleted": {
+                "one": "Deleted {count} file.",
+                "other": "Deleted {count} files."
+            }
+        },
+        "row": {
+            "meta": "{size} · {when}",
+            "label": "{name}, {direction}, {meta}, {status}. {action}",
+            "received": "received",
+            "sent": "sent",
+            "progress": "{name}: {percent}",
+            "moreActions": "More actions: {name}",
+            "actions": "Actions"
+        },
+        "tile": {
+            "label": "{name}, {direction}, {status}"
+        },
+        "rowMenu": {
+            "downloadZip": "Download ZIP",
+            "actions": "Actions",
+            "actionLabel": "{action}: {name}"
+        }
+    },
+    "details": {
+        "terms": {
+            "size": "Size",
+            "received": "Received",
+            "sent": "Sent",
+            "dateTaken": "Date taken",
+            "location": "Location",
+            "camera": "Camera",
+            "length": "Length",
+            "tags": "Tags",
+            "folder": "Folder",
+            "type": "Type",
+            "status": "Status"
+        },
+        "size": {
+            "one": "{size} ({count} byte)",
+            "other": "{size} ({count} bytes)"
+        },
+        "sizeWithDimensions": {
+            "one": "{size} ({count} byte) · {width} × {height}",
+            "other": "{size} ({count} bytes) · {width} × {height}"
+        },
+        "takenFromFile": "{taken} (file date)",
+        "damaged": "Stored copy is damaged. Ask {name} to send it again.",
+        "openInMaps": "Open in Maps",
+        "downloadZip": "Download ZIP",
+        "sendAgain": "Send again",
+        "viewFullSize": "View {name} full size",
+        "openInViewer": "Open {name} in the viewer",
+        "open": "Open",
+        "play": "Play {name}",
+        "cannotPlay": "This browser can’t play this format.",
+        "cannotOpen": "The file could not be opened. It may no longer be on this device."
+    },
+    "viewer": {
+        "title": "Viewer",
+        "position": "{position} of {total}",
+        "terms": {
+            "name": "Name",
+            "taken": "Taken"
+        },
+        "cannotShow": "This browser can’t show this format.",
+        "cannotPlay": "This browser can’t play this format.",
+        "noPreview": "There’s no preview for this kind of file.",
+        "thumbnailOnly": "Only the thumbnail is kept for this item.",
+        "detailsOnly": "Only the details are kept for this item.",
+        "downloadZip": "Download ZIP",
+        "downloadedZip": "Downloaded as a ZIP."
+    },
+    "documents": {
+        "opening": "Opening",
+        "cannotOpen": "This file could not be opened.",
+        "tooLarge": "Too large to preview here.",
+        "textOf": "Text of {name}",
+        "picture": "Picture",
+        "namedPicture": "Picture ({format})",
+        "password": {
+            "title": "This document is protected with a password",
+            "closed": "It stays closed until its password is entered.",
+            "needed": "Enter its password to open it.",
+            "incorrect": "That password is incorrect. Try again.",
+            "field": "Password",
+            "form": "Password for {name}",
+            "open": "Open",
+            "enter": "Enter password"
+        },
+        "pdf": {
+            "unreadable": "This PDF can’t be shown. The file is damaged, or it isn’t a PDF.",
+            "passwordCancelled": "The PDF needs its password to open.",
+            "pageFailed": "This page could not be drawn.",
+            "pages": "Pages of {name}",
+            "page": "Page {page} of {total}"
+        },
+        "text": {
+            "notText": "This file doesn’t read as text.",
+            "empty": "This file is empty.",
+            "cut": "Showing the first {shown} of {total}."
+        },
+        "markup": {
+            "modes": "Show as",
+            "raw": "Raw",
+            "preview": "Preview",
+            "previewOf": "Preview of {name}",
+            "nothingToPreview": "There’s nothing to preview. Tap Raw to see the file as it is."
+        },
+        "tiff": {
+            "unreadable": "This picture can’t be shown. The file is damaged, or it isn’t a TIFF.",
+            "firstPage": "Showing the first of {count} pages."
+        },
+        "word": {
+            "unreadable": "This document can’t be shown. The file is damaged, or it isn’t a Word document.",
+            "empty": "This document is empty.",
+            "oldFormat": "This document was saved by Word 2 or earlier, whose format can’t be shown here.",
+            "xml": "This document is in Word’s XML format, which can’t be shown here.",
+            "notWord": "This file isn’t a Word document.",
+            "rtf": "This document is in Rich Text Format, so its text shows without its formatting.",
+            "word6": "This document is in the Word 6.0 or 95 format, so its text shows without styles, lists or pictures.",
+            "encryptionUnsupported": "This document’s encryption isn’t supported. {reason}",
+            "passwordCancelled": "The document needs its password to open."
+        },
+        "workbook": {
+            "unreadable": "This workbook can’t be shown. The file is damaged, or it isn’t an Excel workbook.",
+            "empty": "This workbook is empty.",
+            "sheetEmpty": "This sheet is empty.",
+            "encryptionUnsupported": "This workbook’s encryption isn’t supported. {reason}",
+            "passwordCancelled": "The workbook needs its password to open.",
+            "rowsAndColumnsCut": "Showing the first {shownRows} of {rows} rows and the first {shownColumns} of {columns} columns.",
+            "rowsCut": "Showing the first {shownRows} of {rows} rows.",
+            "columnsCut": "Showing the first {shownColumns} of {columns} columns.",
+            "sheets": "Sheets",
+            "sheet": "Sheet {sheet} of {name}"
+        }
+    },
+    "nearby": {
+        "title": "Nearby",
+        "hint": "Tap a device to connect",
+        "turnOnFailed": "Couldn’t turn it on. Try again in Settings.",
+        "states": {
+            "emptyTitle": "Open Ether on another device.",
+            "emptyText": "Same Wi‑Fi. It shows up here.",
+            "offlineTitle": "No internet, so nearby devices can’t be found.",
+            "offlineText": "Pair with a code instead.",
+            "offTitle": "Finding nearby devices is off.",
+            "offText": "Turn it on, or pair with a code.",
+            "pausedTitle": "Nearby search is paused while you pair with a code."
+        },
+        "deviceTypes": {
+            "phone": "Phone",
+            "tablet": "Tablet",
+            "desktop": "Computer",
+            "unknown": "Device"
+        },
+        "tags": {
+            "pin": "PIN",
+            "pairedBefore": "Paired before",
+            "unfinished": {
+                "one": "{count} unfinished",
+                "other": "{count} unfinished"
+            }
+        },
+        "connectTo": "Connect to {name}",
+        "waitingFor": "Waiting for {name} to accept…",
+        "connectingTo": "Connecting to {name}…",
+        "stopAsking": "Stop asking {name}",
+        "prompt": {
+            "title": "{name} wants to connect",
+            "titleAgain": "{name} wants to connect again",
+            "platformNearby": "{platform} nearby",
+            "text": "Accept only if you know this device. Both screens then show the same check code."
+        },
+        "pin": {
+            "title": "Enter {name}’s PIN",
+            "text": "{name} has a PIN. With it, you connect straight away.",
+            "label": "PIN",
+            "empty": "Enter the PIN.",
+            "wrong": "Wrong PIN. Try again."
+        },
+        "notes": {
+            "declined": "{name} declined.",
+            "busy": "{name} is busy.",
+            "noAnswer": "{name} didn’t answer.",
+            "canceled": "The request to {name} was cancelled.",
+            "pinEntered": "{name} entered your PIN.",
+            "requestExpired": "The request from {name} expired.",
+            "requestCanceled": "{name} cancelled."
+        },
+        "askProblems": {
+            "notListening": "Nearby devices can’t be reached right now. Try again soon, or pair with a code.",
+            "unknownDevice": "{name} is no longer nearby. Check Ether is open there, or pair with a code.",
+            "invalidCode": "This device’s code couldn’t be sent. Try again, or pair with a code.",
+            "requestEnded": "The request to {name} ended without an answer. Try again.",
+            "sendFailed": "Couldn’t reach {name} through the relays. Try again, or pair with a code.",
+            "failed": "Couldn’t ask {name}. Try again, or pair with a code."
+        },
+        "answerProblems": {
+            "expired": "The request from {name} expired. Try again from {name}.",
+            "invalid": "{name} sent a code that isn’t valid. Try again from {name}.",
+            "version": "{name} runs a different version of Ether. Reload Ether on both devices.",
+            "notSupported": "This browser can’t pair. Try another browser on this device.",
+            "requestEnded": "The request from {name} ended before your reply reached it. Try again from {name}.",
+            "sendFailed": "Couldn’t send your reply to {name}. Try again from {name}, or pair with a code.",
+            "failed": "Couldn’t connect to {name}. Try again, or pair with a code."
+        }
+    },
+    "pairing": {
+        "menuTitle": "Pair with a code",
+        "lead": "For devices that don’t show up nearby. One shows a code, the other scans it and shows one back.",
+        "homeTitle": "Or pair with a code",
+        "otherOptions": "Other options",
+        "showMyCode": "Show my code",
+        "showMyCodeAgain": "Show my code again",
+        "scanCode": "Scan a code",
+        "pasteCode": "Paste a code",
+        "scanReply": "Scan reply",
+        "pasteReply": "Paste reply",
+        "pasteInstead": "Paste instead",
+        "step": "Step {step} of {total}",
+        "screenTitles": {
+            "offer": "Your code",
+            "scan": "Scan a code",
+            "scanReply": "Scan the reply",
+            "answer": "Reply",
+            "connecting": "Connecting",
+            "failure": "Could not connect",
+            "expired": "Code expired"
+        },
+        "offer": {
+            "title": "Scan this on the other device",
+            "nextTitle": "Then get its reply",
+            "preparing": "Preparing your code… If the browser asks for the camera, allow it: the devices find each other more easily.",
+            "failed": "Your code could not be created.",
+            "expires": "Expires in {time} · works once"
+        },
+        "scan": {
+            "offerTitle": "Scan the other device’s code",
+            "replyTitle": "Scan the reply",
+            "offerCamera": "Camera view for the other device’s code",
+            "replyCamera": "Camera view for the reply",
+            "noCamera": "No camera on this device. Use Paste instead."
+        },
+        "answer": {
+            "title": "Show this to the first device",
+            "waiting": "Waiting for the first device to read it…",
+            "creating": "Creating the reply…",
+            "failed": "The reply could not be created.",
+            "systemCameraIos": "Scanning with the Camera app opens Safari, not this app. Scan from inside the app to keep this device’s history."
+        },
+        "connecting": {
+            "title": "Connecting…",
+            "lead": "Both devices are looking for each other on the local network. This takes a few seconds."
+        },
+        "failure": {
+            "title": "The devices couldn’t connect",
+            "lead": "They read each other’s codes but found no way to reach each other. The usual causes:",
+            "versionLead": "The other device runs a different version of Ether. Reload Ether on both devices and pair again.",
+            "showTimeline": "Show the connection timeline"
+        },
+        "expired": {
+            "title": "This code expired, show a new one",
+            "lead": "A code works once, and only for a short time. Show a new one and scan it again."
+        },
+        "messages": {
+            "expired": "This code expired, show a new one.",
+            "notACode": "That isn’t an Ether code. Copy it again and try once more.",
+            "replyPasted": "That’s a reply. Paste it on the first device, the one showing its code.",
+            "replyScanned": "That’s a reply. Scan it with the first device, the one showing its code.",
+            "offerWhereReply": "That’s a code, not a reply. Scan or paste it on the other device.",
+            "invalid": "That code isn’t valid. Check it and try again.",
+            "version": "This code comes from a different version of Ether. Reload Ether on both devices.",
+            "notSupported": "This browser can’t pair. Try another browser on this device.",
+            "failed": "Pairing failed."
+        },
+        "qr": {
+            "copy": "Copy code",
+            "copied": "Copied",
+            "brightness": "Can’t scan it? Turn up the screen brightness.",
+            "offerLabel": "Your pairing code as a QR code",
+            "replyLabel": "Your reply as a QR code",
+            "copyFailed": "This browser won’t copy here. Scan the QR with the other device instead."
+        },
+        "camera": {
+            "starting": "Starting the camera…",
+            "live": "Point the camera at the code.",
+            "blocked": "The camera is blocked. Allow it in the site settings, or use Paste instead.",
+            "notFound": "No camera found. Use Paste instead.",
+            "busy": "Another app is using the camera. Close it, or use Paste instead.",
+            "failed": "The camera could not start. Use Paste instead.",
+            "torch": "Torch",
+            "torchFailed": "The torch could not be switched."
+        },
+        "pasteHints": {
+            "phone": "Allow pasting when your browser asks.",
+            "mac": "Allow clipboard access, or press Cmd+V.",
+            "desktop": "Allow clipboard access, or press Ctrl+V."
+        },
+        "hints": {
+            "isolationTitle": "Guest Wi‑Fi or client isolation",
+            "isolationText": "Some routers block devices from reaching each other, often on guest networks. Join the main network on both devices.",
+            "sameNetworkTitle": "Not on the same network",
+            "sameNetworkText": "Both devices must use the same Wi‑Fi. Check that neither is on mobile data, and that 2.4 GHz and 5 GHz are not separate networks.",
+            "vpnTitle": "VPN on either device",
+            "vpnText": "A VPN can hide or reroute the local network. Turn it off on both devices and try again.",
+            "browsersTitle": "Different browsers",
+            "browsersText": "Pairing works across Safari, Chrome and Firefox. If one browser keeps failing, try another on that device.",
+            "firewallTitle": "Firewall",
+            "firewallText": "A firewall on this computer may block incoming connections from the local network. Allow the browser on private networks.",
+            "localNetworkTitle": "Local network permission",
+            "localNetworkDesktopText": "Chrome and Edge may ask to allow access to devices on your local network. If you blocked it, click the icon next to the address and allow Local network in the site settings.",
+            "localNetworkAndroidText": "Chrome may ask to allow access to devices on your local network. If you blocked it, tap the icon next to the address, open Permissions and allow Local network."
+        }
+    },
+    "sessions": {
+        "title": "Previous sessions",
+        "lead": "Connect to one of these devices and Ether offers to restore its session.",
+        "empty": "No previous sessions.",
+        "connectedNow": "Connected now",
+        "connectionLost": "Connection lost",
+        "lastConnected": "Last connected: {when}",
+        "meta": "{platform} · {status}",
+        "nearbyTag": "Nearby",
+        "unfinishedTag": {
+            "one": "{count} unfinished",
+            "other": "{count} unfinished"
+        },
+        "seeFiles": "See files",
+        "pairWithCode": "Pair with a code",
+        "notNearbyTitle": "{name} isn’t nearby",
+        "notNearbyText": "Open Ether on it on the same Wi‑Fi and it shows up on Home, or pair with a code.",
+        "connectedElsewhereTitle": "Connected to {peer}",
+        "connectedElsewhereText": "Disconnect from {peer} to connect to {name}.",
+        "clearLabel": "Clear session with {name}",
+        "clearTitle": "Clear session with {name}?",
+        "clearText": "Its history and unfinished files on this device go. Downloaded ZIPs keep their copies.",
+        "clearConfirm": "Clear",
+        "cleared": "Cleared {name}."
+    },
+    "restore": {
+        "title": "Restore your session with {name}?",
+        "lastConnected": "Last connected: {when}",
+        "counts": "{received}, {sent}",
+        "received": {
+            "one": "{count} received",
+            "other": "{count} received"
+        },
+        "sent": {
+            "one": "{count} sent",
+            "other": "{count} sent"
+        },
+        "unfinished": {
+            "one": "{count} unfinished file resumes",
+            "other": "{count} unfinished files resume"
+        },
+        "note": "Start fresh clears your history with {name} on both devices.",
+        "restore": "Restore",
+        "startFresh": "Start fresh",
+        "freshEverywhere": "Started fresh. History cleared on both devices.",
+        "freshHereFirst": "Started fresh. {name} clears its copy when you next connect.",
+        "peerStartedFresh": "{name} started fresh. Your history with it was cleared."
+    },
+    "share": {
+        "label": "Shared files",
+        "discard": "Discard",
+        "notNow": "Not now",
+        "promptTitle": {
+            "one": "Send {count} shared file to {name}?",
+            "other": "Send {count} shared files to {name}?"
+        },
+        "promptFile": "{file} · {size}",
+        "promptSize": "{size}",
+        "waiting": {
+            "one": "{count} file ready to send. Connect to a device to send it.",
+            "other": "{count} files ready to send. Connect to a device to send them."
+        },
+        "ready": {
+            "one": "{count} shared file ready to send to {name}.",
+            "other": "{count} shared files ready to send to {name}."
+        },
+        "note": "{size} · Deleted after {hours} if not sent.",
+        "hours": {
+            "one": "{count} hour",
+            "other": "{count} hours"
+        },
+        "discarded": {
+            "one": "{count} shared file discarded. The original stays where it was.",
+            "other": "{count} shared files discarded. The originals stay where they were."
+        },
+        "expired": {
+            "one": "{count} shared file wasn’t sent within {hours} and was deleted.",
+            "other": "{count} shared files weren’t sent within {hours} and were deleted."
+        },
+        "unreadable": "The shared files couldn’t be read. Share them again.",
+        "discardFailed": "The shared files couldn’t be discarded. Try again.",
+        "empty": "Ether sends files only. The text or link that was shared was left out."
+    },
+    "session": {
+        "peerBar": {
+            "label": "Connection",
+            "reconnect": "Reconnect",
+            "reconnectTo": "Reconnect to {name}",
+            "cancelReconnect": "Cancel reconnecting to {name}",
+            "useCode": "Use a code",
+            "notNearby": "Not nearby right now. Open Ether on it on the same Wi‑Fi.",
+            "waitingToShowUp": "Waiting for {name} to show up nearby…",
+            "lost": "Connection lost",
+            "ended": "Disconnected",
+            "withPaused": {
+                "one": "{state} · {count} paused",
+                "other": "{state} · {count} paused"
+            },
+            "notConnected": "Not connected",
+            "lastConnected": "Not connected · last connected: {when}"
+        },
+        "health": {
+            "connected": "Connected",
+            "weak": "Weak",
+            "lost": "Lost",
+            "withRtt": "{status} · {rtt} ms",
+            "otherScreenOff": "{status} · other screen off"
+        },
+        "check": {
+            "chip": "Check",
+            "hint": "Both screens must show {code}. If not, disconnect.",
+            "label": "Check code {spelled}. {hint}"
+        },
+        "menu": {
+            "clearSent": "Clear sent…",
+            "clearReceived": "Clear received…",
+            "reset": "Reset this device…",
+            "nothingToClear": "Nothing to clear yet."
+        },
+        "disconnect": {
+            "title": "Disconnect?",
+            "message": "Running transfers pause. Pair again later and they resume where they stopped."
+        },
+        "clear": {
+            "sentTitle": {
+                "one": "Clear {count} sent file ({size})?",
+                "other": "Clear {count} sent files ({size})?"
+            },
+            "receivedTitle": {
+                "one": "Clear {count} received file ({size})?",
+                "other": "Clear {count} received files ({size})?"
+            },
+            "cancelTitle": {
+                "one": "Cancel and clear the transfer in progress?",
+                "other": "Cancel and clear the {count} transfers in progress?"
+            },
+            "cancelMessage": "They stop now and leave this device. {name} stays paired.",
+            "alsoCancel": {
+                "one": "Also cancel and clear the transfer in progress",
+                "other": "Also cancel and clear the {count} transfers in progress"
+            },
+            "notDownloaded": {
+                "one": "{count} hasn’t been downloaded yet.",
+                "other": "{count} haven’t been downloaded yet."
+            },
+            "peerKeeps": "{name} keeps what it received.",
+            "zipsKeep": "Downloaded ZIPs keep their copies.",
+            "confirm": "Clear",
+            "resetTitle": "Reset this device for {name}?",
+            "resetClears": {
+                "one": "Clears {count} sent or received file ({size}).",
+                "other": "Clears {count} sent and received files ({size})."
+            },
+            "resetClearsAndCancels": {
+                "one": "Clears {count} sent or received file ({size}) {cancels}.",
+                "other": "Clears {count} sent and received files ({size}) {cancels}."
+            },
+            "resetCancels": {
+                "one": "and cancels the transfer in progress",
+                "other": "and cancels the {count} transfers in progress"
+            },
+            "staysPaired": "{name} stays paired; you can send again right away.",
+            "resetConfirm": "Reset",
+            "cleared": {
+                "one": "Cleared {count} file.",
+                "other": "Cleared {count} files."
+            }
+        }
+    },
+    "transfers": {
+        "otherDevice": "the other device",
+        "join": {
+            "parts": "{first} · {second}",
+            "sentences": "{first} {second}"
+        },
+        "pickers": {
+            "media": "Photos & videos",
+            "files": "Files",
+            "folder": "Folder",
+            "group": "Pick files to send",
+            "connectFirst": "Connect to {name} first, then pick the files."
+        },
+        "keepGoing": "Keep going",
+        "keepSending": "Keep sending",
+        "keepReceiving": "Keep receiving",
+        "stopSendingTitle": "Stop sending?",
+        "stopReceivingTitle": "Stop receiving?",
+        "status": {
+            "moved": "Moved",
+            "skipped": "Skipped · already on {name}",
+            "waitingToCheck": "Waiting to check",
+            "checking": "Checking…",
+            "notSentYet": "Not sent yet",
+            "waiting": "Waiting",
+            "sending": "Sending",
+            "receiving": "Receiving",
+            "paused": "Paused",
+            "stopped": "Stopped",
+            "needsPicking": "Needs picking again",
+            "sent": "Sent",
+            "received": "Received",
+            "damaged": "Damaged",
+            "failed": "Failed",
+            "cancelled": "Cancelled",
+            "deletedFromApp": "Deleted from app",
+            "notDownloaded": "Not downloaded yet",
+            "downloaded": "Downloaded"
+        },
+        "notes": {
+            "checkWaiting": "Waiting to check whether {name} already has it",
+            "checking": "Checking whether {name} already has it…",
+            "dataLost": "Partial data was lost, restarting",
+            "adopted": "Picked up an earlier partial",
+            "restarted": "Restarted from the beginning",
+            "storageFull": "Storage full",
+            "partialExpired": "The partial file expired and was deleted",
+            "declined": "Declined by {name}",
+            "noSpace": "Not enough space on {name}",
+            "movedTo": "Moved to {name}",
+            "movedElsewhere": "Moved to another device",
+            "stoppedEmpty": "Stopped before any of it arrived. Resume sends it.",
+            "stoppedAt": "Stopped at page {done} of {total} ({percent}%). What arrived is kept; Resume continues from there.",
+            "pickToResume": "Pick {name} again to resume.",
+            "pickToResumeFrom": "Pick {name} again to resume from page {done} of {total} ({percent}%).",
+            "failedWithDetail": "Failed: {detail}",
+            "notVerified": "The file could not be verified."
+        },
+        "actions": {
+            "pickAgain": "Pick file again",
+            "deletePartial": "Delete partial",
+            "sendAgain": "Send again",
+            "select": "Select {name}"
+        },
+        "counts": {
+            "skipped": {
+                "one": "{count} skipped",
+                "other": "{count} skipped"
+            },
+            "downloaded": {
+                "one": "{count} downloaded",
+                "other": "{count} downloaded"
+            },
+            "failed": {
+                "one": "{count} failed",
+                "other": "{count} failed"
+            },
+            "cancelled": {
+                "one": "{count} cancelled",
+                "other": "{count} cancelled"
+            },
+            "stopped": {
+                "one": "{count} stopped",
+                "other": "{count} stopped"
+            }
+        },
+        "total": {
+            "title": "Total progress",
+            "stopped": "Stopped",
+            "finished": "Finished",
+            "ringLabel": "{title}, {percent}",
+            "done": {
+                "one": "{count} of {total} done",
+                "other": "{count} of {total} done"
+            },
+            "bytes": "{done} of {total}",
+            "bytesWithSpeed": "{done} of {total} · {speed}",
+            "keptResume": "What arrived is kept. Resume continues from there.",
+            "keptConnect": "What arrived is kept. Connect to {name} again to resume.",
+            "announce": "{title}. {counts}.",
+            "stopAllTitle": "Stop all transfers?",
+            "stopMessage": "Finished files stay. Files still moving stop here and on {name}; what arrived is kept, so you can resume them later."
+        },
+        "file": {
+            "stopSendingMessage": "{name} stops here, and what {peer} received of it so far is deleted.",
+            "stopReceivingMessage": "{name} stops here, and what arrived of it so far is deleted.",
+            "deletePartialTitle": "Delete the partial file?",
+            "deletePartialSent": "What {peer} received of {name} is deleted. Sending it again starts from the beginning.",
+            "deletePartialReceived": "What arrived of {name} is deleted. Sending it again starts from the beginning.",
+            "deleteTitle": "Delete from Ether?",
+            "deleteNotDownloaded": "{name} is not downloaded yet. Deleting removes it from this device.",
+            "deleteDownloaded": "The ZIP you downloaded keeps {name}; only the copy in Ether is removed.",
+            "sendingAgain": "Sending {name} again."
+        },
+        "incoming": {
+            "batchTitle": {
+                "one": "{name} wants to send you {count} item",
+                "other": "{name} wants to send you {count} items"
+            },
+            "fileTitle": "{name} wants to send you {file}",
+            "filesTitle": {
+                "one": "{name} wants to send you {count} file",
+                "other": "{name} wants to send you {count} files"
+            },
+            "size": "{size}.",
+            "sizeFree": "{size} · Free: {free}.",
+            "noneFits": "None of it fits.",
+            "notAllFits": "Not everything fits.",
+            "bytes": "{size}",
+            "acceptFits": "Accept what fits ({count})",
+            "acceptAll": "Accept all",
+            "declinedBatch": {
+                "one": "Declined {count} item from {name}.",
+                "other": "Declined {count} items from {name}."
+            },
+            "receivingFits": {
+                "one": "Receiving only the item that fits. The rest are skipped.",
+                "other": "Receiving the {count} items that fit. The rest are skipped."
+            },
+            "receivingAll": {
+                "one": "Receiving {count} item. Free up space before it runs out.",
+                "other": "Receiving all {count} items. Free up space before it runs out."
+            },
+            "declinedFile": "Declined {name}.",
+            "declinedFiles": {
+                "one": "Declined {count} file.",
+                "other": "Declined {count} files."
+            }
+        },
+        "elsewhere": {
+            "label": "Unfinished files from other devices",
+            "fromDevice": {
+                "one": "{count} unfinished file from {source} ({size}). Send it to {name}?",
+                "other": "{count} unfinished files from {source} ({size}). Send them to {name}?"
+            },
+            "fromDevices": {
+                "one": "{count} unfinished file from {devices} other devices ({size}). Send it to {name}?",
+                "other": "{count} unfinished files from {devices} other devices ({size}). Send them to {name}?"
+            },
+            "row": {
+                "one": "{name}: {count} file ({size})",
+                "other": "{name}: {count} files ({size})"
+            },
+            "pickFirst": {
+                "one": "{count} file must be picked again on this device before it can be sent.",
+                "other": "{count} files must be picked again on this device before they can be sent."
+            },
+            "sendTo": "Send to {name}",
+            "notNow": "Not now",
+            "sent": {
+                "one": "{count} sent",
+                "other": "{count} sent"
+            },
+            "toPick": {
+                "one": "{count} to pick again",
+                "other": "{count} to pick again"
+            },
+            "summary": "{sent}, {pick}"
+        },
+        "zip": {
+            "downloaded": {
+                "one": "{count} file downloaded as a ZIP.",
+                "other": "{count} files downloaded as a ZIP."
+            },
+            "failed": "The ZIP could not be built.",
+            "failedWithDetail": "The ZIP could not be built. {detail}"
+        }
+    },
+    "errors": {
+        "generic": "Something went wrong.",
+        "damaged": "The stored copy of {name} is damaged. Ask {peer} to send it again.",
+        "damagedUnnamed": "A stored copy is damaged. Ask {peer} to send it again.",
+        "client": {
+            "notConnected": "Not connected. Pair the devices again to continue.",
+            "busy": "Disconnect first, then try again.",
+            "codeInvalid": "This code isn’t valid. Check it and try again.",
+            "codeExpired": "This code has expired. Show a new one.",
+            "codeVersion": "This code comes from another version of Ether. Update Ether on both devices.",
+            "codeUsed": "This code was already used. Show a new one.",
+            "gatheringTimeout": "The connection couldn’t be prepared in time. Try again.",
+            "connectTimeout": "The devices couldn’t connect in time. Try again.",
+            "iceFailed": "The devices couldn’t reach each other. Check that both are on the same Wi‑Fi.",
+            "protocolVersion": "The other device runs another version of Ether. Update Ether on both devices.",
+            "noSpace": "Not enough free space on this device.",
+            "storageFull": "Storage is full. Free some space and resume.",
+            "fileNotFound": "That file is no longer in the app.",
+            "fileUnreadable": "The file could not be read. Pick it again.",
+            "notSupported": "This browser can’t do that.",
+            "invalidState": "That can’t be done right now. Try again.",
+            "canceled": "That was cancelled.",
+            "timeout": "The other device didn’t answer in time. Try again.",
+            "internal": "Something went wrong. Try again.",
+            "invalidArgument": "These files can’t be sent.",
+            "verifyFailed": "The stored copy is damaged. Ask the other device to send it again."
+        }
+    }
+}

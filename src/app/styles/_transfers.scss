@@ -1,0 +1,557 @@
+@use 'layout';
+
+// The session screen (§4.5): the peer bar, the picker buttons and the Total progress floating over the list.
+// The peer bar adapts to the width of the session through a container query.
+
+// D8: once connected, the session takes the whole width, up to about 1,600 px, so the files get the room.
+// While the Total progress shows, the room under the last row keeps it from ever covering a row.
+.session-screen {
+    container: session / inline-size;
+    flex: 1 0 auto;
+    gap: 10px;
+    max-inline-size: 1600px;
+
+    &:has(> .total-float:not([hidden])) {
+        padding-block-end: 64px;
+    }
+}
+
+// The peer bar: one compact row on every layout, avatar, name and state, the chip or the actions, then ⋯.
+.peer-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+    padding: 6px 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 1px 2px var(--shadow);
+
+    // The link is gone, dropped (lost) or closed by the other device (ended): red, so it can't be missed.
+    // The text keeps its own colour for contrast; the border, its thick start edge and the avatar carry the red.
+    &[data-link="lost"],
+    &[data-link="ended"] {
+        background: var(--fail-soft);
+        border-color: var(--fail);
+        border-inline-start-width: 4px;
+    }
+
+    .session-menu {
+        color: var(--muted);
+    }
+}
+
+.peer-avatar {
+    display: grid;
+    flex: none;
+    place-items: center;
+    inline-size: 42px;
+    block-size: 42px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 50%;
+
+    .icon {
+        inline-size: 22px;
+        block-size: 22px;
+    }
+}
+
+.peer-bar[data-link="offline"] .peer-avatar {
+    color: var(--muted);
+    background: var(--surface-sunken);
+}
+
+.peer-bar:is([data-link="lost"], [data-link="ended"]) .peer-avatar {
+    color: var(--text-inverse);
+    background: var(--fail);
+}
+
+.peer-text {
+    display: grid;
+    flex: 1 1 0;
+    min-inline-size: 0;
+}
+
+.peer-name {
+    overflow: hidden;
+    min-inline-size: 0;
+    margin: 0;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.peer-health,
+.status-sub {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow: hidden;
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.health-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+// "Not nearby…", or why nearby devices can't be found, wraps, unlike the one-line state above it.
+.status-nearby {
+    white-space: normal;
+}
+
+.health-dot {
+    flex: none;
+    inline-size: 8px;
+    block-size: 8px;
+    background: var(--ok);
+    border-radius: 50%;
+}
+
+.peer-health[data-health="weak"] .health-dot {
+    background: var(--warn);
+}
+
+.peer-health[data-health="lost"] .health-dot,
+.peer-bar:is([data-link="lost"], [data-link="ended"]) .status-sub .health-dot {
+    background: var(--fail);
+}
+
+.peer-bar[data-link="offline"] .status-sub .health-dot {
+    display: none;
+}
+
+// Reconnect waiting for the peer to show up nearby or to say yes, under the name; Cancel takes Reconnect's place.
+.status-waiting {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+
+    .spinner {
+        inline-size: 16px;
+        block-size: 16px;
+    }
+}
+
+.status-side {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+// Why Reconnect didn't pair, e.g. "Pixel 8 declined.", across the whole bar.
+.status-note {
+    flex-basis: 100%;
+    margin: 0;
+}
+
+// SP-02: "Check BXWU", small but always on screen while connected; a tap shows what it is for.
+.check-chip {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 4px;
+    min-block-size: 32px;
+    padding: 0 10px;
+    font: inherit;
+    font-size: 0.75rem;
+    color: var(--muted);
+    background: var(--surface-sunken);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+
+    &:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+}
+
+// Touch screens: a 44 px target with the same 32 px pill drawn inside it.
+@media (pointer: coarse) {
+    .check-chip {
+        position: relative;
+        isolation: isolate;
+        min-block-size: 44px;
+        background: transparent;
+        border-color: transparent;
+
+        &::before {
+            position: absolute;
+            inset: 6px 0;
+            z-index: -1;
+            background: var(--surface-sunken);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            content: "";
+        }
+    }
+}
+
+.check-code-value {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text);
+}
+
+// Narrow phones keep the code and drop the word, and the avatar alone says what kind of device the peer is;
+// tighter spacing leaves the name the room.
+@media (max-width: 420px) {
+    .check-chip-label,
+    .peer-platform {
+        display: none;
+    }
+
+    .peer-bar {
+        gap: 8px;
+        padding: 8px 8px 8px 10px;
+    }
+
+    .peer-bar .peer-avatar {
+        inline-size: 34px;
+        block-size: 34px;
+    }
+
+    .check-chip {
+        padding: 0 8px;
+    }
+}
+
+// A narrow bar gives Reconnect and Use a code a row of their own under the name, and ⋯ stays on the first row.
+@container session (max-width: 559px) {
+    .peer-bar:not([data-link="connected"]) .status-side {
+        flex-basis: 100%;
+        order: 1;
+        padding-inline-start: 54px;
+    }
+}
+
+@media (max-width: 420px) {
+    .peer-bar:not([data-link="connected"]) .status-side {
+        padding-inline-start: 42px;
+    }
+}
+
+// The picker buttons above the list, always shown: thin, icon and label on one line. They share the width
+// equally, unless a long label needs more, as "Photos & videos" does on a phone; one that doesn't fit wraps.
+.picker-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.picker-button {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-block-size: 40px;
+    padding: 6px 12px;
+    font: inherit;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: border-color 0.12s ease;
+
+    &:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+
+    &[aria-disabled="true"] {
+        cursor: default;
+        opacity: 0.55;
+    }
+}
+
+@media (hover: hover) {
+    .picker-button:hover:not([aria-disabled="true"]) {
+        border-color: var(--accent);
+    }
+}
+
+.picker-button-icon {
+    display: inline-flex;
+    color: var(--accent);
+
+    .icon {
+        inline-size: 20px;
+        block-size: 20px;
+    }
+}
+
+@include layout.portrait-phone {
+    .picker-button {
+        gap: 6px;
+        padding-inline: 8px;
+        font-size: 0.875rem;
+    }
+}
+
+// Unfinished files of other devices, above the picker buttons.
+.prompt-card {
+    display: grid;
+    gap: 8px;
+    padding: 12px 14px;
+    font-size: 0.9375rem;
+    background: var(--info-soft);
+    border-radius: var(--radius);
+}
+
+.prompt-note {
+    font-size: 0.875rem;
+    color: var(--muted);
+}
+
+.unfinished-elsewhere-list {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding-inline-start: 20px;
+    font-size: 0.875rem;
+}
+
+.prompt-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+// Total progress, floating at the bottom left over the page, clear of a phone's home indicator: a ring with the
+// percent inside, and a drawer that slides out to its right with three lines and the buttons. Below the dialogs,
+// the toasts and the log viewer.
+.total-float {
+    position: fixed;
+    inset-block-end: calc(16px + env(safe-area-inset-bottom));
+    inset-inline-start: max(16px, env(safe-area-inset-left));
+    z-index: 20;
+}
+
+.transfer-total {
+    --ring-size: 52px;
+    --drawer-size: min(calc(100vw - 32px - var(--ring-size) - 10px), 520px);
+
+    display: flex;
+    align-items: center;
+    block-size: calc(var(--ring-size) + 10px);
+    padding: 4px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    box-shadow: 0 6px 20px var(--shadow-strong);
+    cursor: pointer;
+}
+
+.total-ring {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    inline-size: var(--ring-size);
+    block-size: var(--ring-size);
+    padding: 0;
+    font: inherit;
+    color: var(--text);
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.total-ring-svg {
+    position: absolute;
+    inset: 0;
+
+    svg {
+        display: block;
+        inline-size: 100%;
+        block-size: 100%;
+        transform: rotate(-90deg);
+    }
+}
+
+.total-ring-track,
+.total-ring-fill {
+    fill: none;
+    stroke-width: 4;
+}
+
+.total-ring-track {
+    stroke: var(--surface-sunken);
+}
+
+// Accent while files move, orange once stopped, green once finished.
+.total-ring-fill {
+    stroke: var(--accent);
+    stroke-dasharray: 100;
+    stroke-dashoffset: calc(100 - var(--ring, 0));
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.2s ease;
+}
+
+.transfer-total[data-stopped="true"] .total-ring-fill {
+    stroke: var(--warn);
+}
+
+.transfer-total[data-finished="true"] .total-ring-fill {
+    stroke: var(--ok);
+}
+
+.total-ring-value {
+    position: relative;
+    display: grid;
+    place-items: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+
+    .icon {
+        inline-size: 22px;
+        block-size: 22px;
+        color: var(--ok);
+    }
+}
+
+// Closed, the drawer takes no room and can't be reached; open, it slides out to the right of the ring.
+.total-drawer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    inline-size: 0;
+    block-size: var(--ring-size);
+    overflow: hidden;
+    white-space: nowrap;
+    visibility: hidden;
+    opacity: 0;
+    transition: inline-size 0.3s ease, opacity 0.2s ease, padding 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.transfer-total[data-expanded="true"] .total-drawer {
+    inline-size: var(--drawer-size);
+    padding-inline: 8px 4px;
+    visibility: visible;
+    opacity: 1;
+    transition: inline-size 0.3s ease, opacity 0.2s ease, padding 0.3s ease, visibility 0s linear 0s;
+}
+
+// The title with the elapsed time, the bytes with the speed, and the time left: three short lines.
+.total-details {
+    display: grid;
+    flex: 1 1 auto;
+    min-inline-size: 0;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    color: var(--muted);
+
+    p {
+        overflow: hidden;
+        margin: 0;
+        text-overflow: ellipsis;
+    }
+}
+
+.total-heading {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.total-clock {
+    font-variant-numeric: tabular-nums;
+}
+
+.total-actions {
+    display: flex;
+    flex: none;
+    gap: 4px;
+
+    .button {
+        min-block-size: 36px;
+        padding: 4px 12px;
+        font-size: 0.8125rem;
+    }
+}
+
+.total-done {
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.total-status {
+    @include layout.screen-reader-only;
+}
+
+// Portrait phones: words only, so Resume and Done fit beside the lines.
+@include layout.portrait-phone {
+    .total-actions .button-icon {
+        display: none;
+    }
+}
+
+// Shared with the session's rows: the 44 px checkbox of a selectable row and the list reset.
+.file-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.file-name {
+    min-inline-size: 0;
+}
+
+.file-check {
+    display: grid;
+    flex: none;
+    place-items: center;
+    inline-size: 44px;
+    block-size: 44px;
+    margin-inline-start: -8px;
+    cursor: pointer;
+
+    &[hidden] {
+        display: none;
+    }
+}
+
+.file-check-box {
+    inline-size: 20px;
+    block-size: 20px;
+    margin: 0;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+@include layout.reduced-motion {
+    .total-ring-fill,
+    .total-drawer,
+    .transfer-total[data-expanded="true"] .total-drawer {
+        transition: none;
+    }
+}
